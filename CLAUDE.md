@@ -38,3 +38,4 @@ No test framework or linter is set up. Validate changes with `tsc -b`.
 - **Quick capture syntax**: `#slug` → project, `🔴`/`🟡`/`🟢` or `!u`/`!i`/`!n` → priority, `@demain`/`@lundi`/`@YYYY-MM-DD` → due date, `:dev`/`:formation`/etc. → type.
 - **French UI**: all labels, day names, date formatting are in French.
 - **No backend**: purely client-side. No API calls, no auth.
+https://todo-app-moetez.netlify.app/
